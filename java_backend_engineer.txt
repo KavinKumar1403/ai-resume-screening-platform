@@ -1,0 +1,3 @@
+Java Backend Engineer
+Experience: 7 years designing and developing Spring Boot applications, REST APIs, Hibernate-based persistence, and enterprise integration.
+Skills: Java, Spring Boot, Hibernate, PostgreSQL, Microservices, REST API, Kubernetes.

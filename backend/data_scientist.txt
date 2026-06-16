@@ -1,0 +1,3 @@
+Data Scientist
+Experience: 5 years performing statistical modeling, machine learning, data visualization, and production model deployment. Worked with Python, pandas, scikit-learn, TensorFlow, and cloud analytics.
+Skills: Python, Pandas, scikit-learn, TensorFlow, SQL, data analysis, feature engineering.

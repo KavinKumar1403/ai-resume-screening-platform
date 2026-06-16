@@ -1,0 +1,3 @@
+Senior Python Engineer
+Experience: 8 years building backend services with Python, FastAPI, SQLAlchemy, PostgreSQL, Docker, and Celery. Led teams building scalable microservices and AI-driven platforms.
+Skills: Python, FastAPI, SQLAlchemy, PostgreSQL, Docker, Kubernetes, Celery, Git, REST APIs.
